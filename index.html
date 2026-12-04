@@ -1,3 +1,4 @@
+```html
 <!doctype html>
 <html lang="en">
   <head>
@@ -14,21 +15,27 @@
     />
     <link rel="stylesheet" href="style.css" />
   </head>
+
   <body>
     <div class="wrap">
       <header class="top">
         <a class="logo" href="#top">Uddhav Thengade</a>
+
         <nav aria-label="Sections">
-          <a href="#about">About</a><a href="#skills">Skills</a
-          ><a href="#project">Project</a><a href="#education">Education</a
-          ><a href="#contact">Contact</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#project">Project</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
         </nav>
-        <a class="btn main nav-cv" href="Uddhav_Thengade_Resume.pdf" download
-          >Download resume</a
-        >
+
+        <a class="btn main nav-cv" href="Uddhav_Thengade_Resume.pdf" download>
+          Download resume
+        </a>
       </header>
 
       <main id="top">
+        <!-- HERO SECTION -->
         <div class="hero">
           <div>
             <h1>
@@ -36,22 +43,28 @@
               <span class="w"></span>
               <span class="w"><span style="--i: 2">Thengade</span></span>
             </h1>
+
             <p class="role">
-              <span id="typed">Aspiring Data Analyst</span
-              ><span class="caret" aria-hidden="true"></span>
+              <span id="typed">Aspiring Data Analyst</span>
+              <span class="caret" aria-hidden="true"></span>
             </p>
+
             <p class="lead">
               I turn raw data into clear dashboards and decisions, using Python,
               SQL, Excel and Power BI.
             </p>
+
             <div class="btns">
-              <a class="btn main" href="Uddhav_Thengade_Resume.pdf" download
-                >Download resume</a
-              >
+              <a class="btn main" href="Uddhav_Thengade_Resume.pdf" download>
+                Download resume
+              </a>
               <a class="btn" href="#project">See my project</a>
-              <a class="btn" href="mailto:uddhavthengade@gmail.com">Email me</a>
+              <a class="btn" href="mailto:uddhavthengade@gmail.com">
+                Email me
+              </a>
             </div>
           </div>
+
           <div class="photo">
             <img
               src="photo.jpg"
@@ -62,26 +75,33 @@
           </div>
         </div>
 
+        <!-- QUICK STATS -->
         <div class="stats" aria-label="Quick facts">
           <div>
-            <b data-count="7.99" data-dec="2">7.99</b
-            ><span>CGPA in B.C.S.</span>
+            <b data-count="7.99" data-dec="2">7.99</b>
+            <span>CGPA in B.C.S.</span>
           </div>
+
           <div>
-            <b data-count="5" data-suf="+">5+</b
-            ><span>Languages and query tools</span>
+            <b data-count="5" data-suf="+">5+</b>
+            <span>Languages and query tools</span>
           </div>
+
           <div>
-            <b data-count="2">2</b><span>BI tools: Power BI, Tableau</span>
+            <b data-count="2">2</b>
+            <span>BI tools: Power BI, Tableau</span>
           </div>
-          
+
           <div>
-            <b data-count="1">1</b><span>Python Full Stack Application</span>
+            <b data-count="1">1</b>
+            <span>Python Full Stack Application</span>
           </div>
         </div>
 
+        <!-- ABOUT SECTION -->
         <section id="about">
           <h2>About me</h2>
+
           <p class="about">
             I’m an aspiring data analyst from Maharashtra, India, with hands-on
             knowledge of Python, SQL, Microsoft Excel, Power BI and data
@@ -92,8 +112,10 @@
           </p>
         </section>
 
+        <!-- SKILLS SECTION -->
         <section id="skills">
           <h2>Technical skills</h2>
+
           <div class="skills">
             <div class="skill">
               <h3>Programming</h3>
@@ -105,6 +127,7 @@
                 <li>JavaScript</li>
               </ul>
             </div>
+
             <div class="skill">
               <h3>Python libraries</h3>
               <ul class="chips">
@@ -114,6 +137,7 @@
                 <li>Seaborn</li>
               </ul>
             </div>
+
             <div class="skill">
               <h3>Databases</h3>
               <ul class="chips">
@@ -121,6 +145,7 @@
                 <li>PostgreSQL</li>
               </ul>
             </div>
+
             <div class="skill">
               <h3>Data visualization</h3>
               <ul class="chips">
@@ -128,6 +153,7 @@
                 <li>Tableau</li>
               </ul>
             </div>
+
             <div class="skill">
               <h3>Microsoft Excel</h3>
               <ul class="chips">
@@ -144,6 +170,7 @@
                 <li>Charts and Dashboards</li>
               </ul>
             </div>
+
             <div class="skill">
               <h3>Tools and methods</h3>
               <ul class="chips">
@@ -159,9 +186,71 @@
           </div>
         </section>
 
+        <!-- PROJECT SECTION -->
         <section id="project">
-          <h2>Project</h2>
+          <h2>Projects</h2>
 
+          <!-- QUESTIONAI PROJECT -->
+          <article class="card project">
+            <h3>QuestionAI – AI-Powered Question Paper Generator</h3>
+
+            <p class="meta">
+              Python · Flask · Google Gemini API · Gemini Embeddings ·
+              LangChain · FAISS · RAG · PyMuPDF · ReportLab · Render
+            </p>
+
+            <ul>
+              <li>
+                Developed an AI-powered web application that generates
+                question papers automatically from uploaded PDF study materials.
+              </li>
+
+              <li>
+                Implemented PDF text extraction using PyMuPDF and text chunking
+                using LangChain to prepare study content for semantic retrieval.
+              </li>
+
+              <li>
+                Integrated Gemini embeddings and FAISS vector search to retrieve
+                relevant content using a Retrieval-Augmented Generation (RAG)
+                workflow.
+              </li>
+
+              <li>
+                Connected the Google Gemini API to generate questions based on
+                uploaded study materials and selected difficulty levels.
+              </li>
+
+              <li>
+                Generated downloadable question-paper PDFs using ReportLab.
+              </li>
+
+              <li>
+                Deployed the Flask application on Render and maintained the
+                source code using Git and GitHub.
+              </li>
+            </ul>
+
+            <a
+              class="btn main"
+              href="https://questionai-oregon.onrender.com/"
+              target="_blank"
+              rel="noopener"
+            >
+              View Live Project
+            </a>
+
+            <a
+              class="btn main"
+              href="https://github.com/UddhavThengade/Question-AI"
+              target="_blank"
+              rel="noopener"
+            >
+              View Source Code on GitHub
+            </a>
+          </article>
+
+          <!-- CAMPUSCARE PROJECT -->
           <article class="card project">
             <h3>CampusCare – Smart Campus Complaint and Management System</h3>
 
@@ -176,27 +265,33 @@
                 complaint management and communication between students and
                 administrators.
               </li>
+
               <li>
                 Implemented secure student registration, login, profile
                 management, and password management using Flask and Python.
               </li>
+
               <li>
                 Built a complaint management system that allows students to
                 submit complaints with descriptions and image attachments.
               </li>
+
               <li>
                 Developed an admin dashboard to manage complaints, update
                 complaint statuses, publish notices, and manage student
                 notifications.
               </li>
+
               <li>
                 Integrated a cloud-hosted MySQL-compatible TiDB database to
                 store user accounts, complaints, notices, and notifications.
               </li>
+
               <li>
                 Implemented PDF complaint report generation and email
                 notification functionality.
               </li>
+
               <li>
                 Deployed the application on Render and maintained the source
                 code using Git and GitHub.
@@ -222,101 +317,65 @@
             </a>
           </article>
 
+          <!-- SWIGGY PROJECT -->
           <article class="card project">
             <h3>Swiggy Sales Analysis Dashboard and Visualization</h3>
+
             <p class="meta">
               Power BI · SQL · Microsoft Excel · Power Query · DAX
             </p>
+
             <ul>
               <li>
                 Built an interactive sales dashboard in Power BI and Excel to
                 analyze food delivery data.
               </li>
+
               <li>
                 Cleaned and transformed the data to improve its quality and the
                 insights drawn from it.
               </li>
+
               <li>
                 Created interactive charts and KPIs covering sales performance,
                 customer preferences, restaurant ratings and order trends.
               </li>
+
               <li>
                 Used Excel for data preparation and Power BI for the dashboard
                 and business insights.
               </li>
+
               <li>
                 Identified key business trends to support data-driven decisions.
               </li>
             </ul>
+
             <a
               class="btn main"
               href="https://github.com/UddhavThengade/Swiggy-PowerBI-Dashboard/tree/main/power%20BI"
               target="_blank"
               rel="noopener"
-              >View project on GitHub</a
             >
+              View project on GitHub
+            </a>
           </article>
         </section>
 
+        <!-- EDUCATION SECTION -->
         <section id="education">
           <h2>Education and certificates</h2>
+
           <ul class="edu">
             <li>
               <h3>Bachelor of Computer Science (B.C.S.)</h3>
               <div>Shiv Chhatrapati College, Chhatrapati Sambhaji Nagar</div>
               <div class="yr">2023 to 2026 · CGPA 7.99</div>
             </li>
+
             <li>
               <h3>Higher Secondary Certificate (HSC)</h3>
               <div>
                 Rajiv Gandhi Jr. College, Ghodegaon, Chhatrapati Sambhaji Nagar
               </div>
-              <div class="yr">2022 to 2023 · 68.00%</div>
-            </li>
-            <li>
-              <h3>Secondary School Certificate (SSC)</h3>
-              <div>SJMV Ghodegaon, Sambhajinagar</div>
-              <div class="yr">2020 to 2021 · 80.00%</div>
-            </li>
-            <hr />
-            <li>
-              <h3>Walmart Global Tech</h3>
-              <div>Advanced Software Engineering job simulation</div>
-              <div class="yr">Certificate</div>
-            </li>
-          </ul>
-        </section>
-
-        <section id="contact">
-          <div class="contact">
-            <h2>Let’s work with data together</h2>
-            <p>
-              I’m open to data analyst roles and internships. Send me a message
-              and I’ll reply soon.
-            </p>
-            <a class="btn main" href="mailto:uddhavthengade@gmail.com"
-              >uddhavthengade@gmail.com</a
-            >
-            <a class="btn" href="tel:+919637324805">+91 96373 24805</a>
-            <a
-              class="btn"
-              href="https://www.linkedin.com/in/uddhav-thengade-77a807325"
-              target="_blank"
-              rel="noopener"
-              >LinkedIn</a
-            >
-            <a
-              class="btn"
-              href="https://github.com/UddhavThengade"
-              target="_blank"
-              rel="noopener"
-              >GitHub</a
-            >
-          </div>
-        </section>
-      </main>
-      <footer>© 2026 Uddhav Thengade · Maharashtra, India</footer>
-    </div>
-    <script src="script.js"></script>
-  </body>
-</html>
+              <div
