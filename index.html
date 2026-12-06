@@ -19,6 +19,31 @@
       href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=DM+Sans:wght@400;500&display=swap"
     />
     <link rel="stylesheet" href="style.css" />
+
+    <!-- PROJECT IMAGE STYLING -->
+    <style>
+      .project-image {
+        width: 100%;
+        margin: 20px 0;
+        overflow: hidden;
+        border-radius: 14px;
+        border: 1px solid rgba(128, 128, 128, 0.25);
+        background: #f5f5f5;
+      }
+
+      .project-image img {
+        display: block;
+        width: 100%;
+        height: auto;
+        max-height: 420px;
+        object-fit: contain;
+        transition: transform 0.35s ease;
+      }
+
+      .project-image:hover img {
+        transform: scale(1.02);
+      }
+    </style>
   </head>
 
   <body>
@@ -40,6 +65,7 @@
       </header>
 
       <main id="top">
+
         <!-- HERO SECTION -->
         <div class="hero">
           <div>
@@ -223,6 +249,14 @@
           <article class="card project">
             <h3>QuestionAI – AI-Powered Question Paper Generator</h3>
 
+            <div class="project-image">
+              <img
+                src="images/questionai.png"
+                alt="QuestionAI question paper generator dashboard"
+                loading="lazy"
+              />
+            </div>
+
             <p class="meta">
               Python · Flask · Google Gemini API · LangChain · FAISS ·
               HTML · CSS · JavaScript · Bootstrap
@@ -282,6 +316,14 @@
           <!-- CAMPUSCARE PROJECT -->
           <article class="card project">
             <h3>CampusCare – Smart Campus Complaint and Management System</h3>
+
+            <div class="project-image">
+              <img
+                src="images/campuscare.png"
+                alt="CampusCare complaint management dashboard"
+                loading="lazy"
+              />
+            </div>
 
             <p class="meta">
               Python · Flask · MySQL · TiDB Cloud · HTML5 · CSS3 ·
@@ -348,6 +390,14 @@
           <!-- SWIGGY PROJECT -->
           <article class="card project">
             <h3>Swiggy Sales Analysis Dashboard and Visualization</h3>
+
+            <div class="project-image">
+              <img
+                src="images/swiggy-dashboard.png"
+                alt="Swiggy sales analysis Power BI dashboard"
+                loading="lazy"
+              />
+            </div>
 
             <p class="meta">
               Power BI · SQL · Microsoft Excel · Power Query · DAX
