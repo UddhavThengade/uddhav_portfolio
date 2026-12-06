@@ -1,4 +1,4 @@
-```html
+
 <!doctype html>
 <html lang="en">
   <head>
@@ -7,7 +7,12 @@
       name="viewport"
       content="width=device-width, initial-scale=1, viewport-fit=cover"
     />
+    <meta
+      name="description"
+      content="Uddhav Thengade's Data Analyst Portfolio. Explore projects in Python, SQL, Power BI, Excel, Flask and Generative AI."
+    />
     <title>Uddhav Thengade – Data Analyst Portfolio</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
       rel="stylesheet"
@@ -24,7 +29,7 @@
         <nav aria-label="Sections">
           <a href="#about">About</a>
           <a href="#skills">Skills</a>
-          <a href="#project">Project</a>
+          <a href="#project">Projects</a>
           <a href="#education">Education</a>
           <a href="#contact">Contact</a>
         </nav>
@@ -50,15 +55,17 @@
             </p>
 
             <p class="lead">
-              I turn raw data into clear dashboards and decisions, using Python,
-              SQL, Excel and Power BI.
+              I turn raw data into meaningful insights, interactive dashboards
+              and smarter decisions using Python, SQL, Excel and Power BI.
+              I also enjoy building practical web applications and AI-powered
+              solutions.
             </p>
 
             <div class="btns">
               <a class="btn main" href="Uddhav_Thengade_Resume.pdf" download>
                 Download resume
               </a>
-              <a class="btn" href="#project">See my project</a>
+              <a class="btn" href="#project">Explore projects</a>
               <a class="btn" href="mailto:uddhavthengade@gmail.com">
                 Email me
               </a>
@@ -68,7 +75,7 @@
           <div class="photo">
             <img
               src="photo.jpg"
-              alt="Portrait of Uddhav Thengade in a navy blazer and white shirt"
+              alt="Portrait of Uddhav Thengade"
               width="480"
               height="480"
             />
@@ -84,7 +91,7 @@
 
           <div>
             <b data-count="5" data-suf="+">5+</b>
-            <span>Languages and query tools</span>
+            <span>Programming languages</span>
           </div>
 
           <div>
@@ -93,8 +100,8 @@
           </div>
 
           <div>
-            <b data-count="1">1</b>
-            <span>Python Full Stack Application</span>
+            <b data-count="3">3</b>
+            <span>Completed projects</span>
           </div>
         </div>
 
@@ -103,12 +110,20 @@
           <h2>About me</h2>
 
           <p class="about">
-            I’m an aspiring data analyst from Maharashtra, India, with hands-on
-            knowledge of Python, SQL, Microsoft Excel, Power BI and data
-            visualization. I’m comfortable with data cleaning, transformation,
-            exploratory analysis and dashboard development. I’m looking for a
-            role where I can apply my analytical and problem-solving skills to
-            find useful insights and support data-driven business decisions.
+            I’m an aspiring Data Analyst from Maharashtra, India, with a
+            Bachelor of Computer Science degree and hands-on knowledge of
+            Python, SQL, Microsoft Excel, Power BI and data visualization.
+            I have practical experience in data cleaning, data transformation,
+            exploratory data analysis and dashboard development.
+
+            Along with analytics, I have developed full-stack web applications
+            and an AI-powered question paper generation system. I enjoy learning
+            new technologies, solving problems and turning ideas into practical
+            solutions.
+
+            I’m looking for an opportunity where I can apply my analytical
+            skills, continue learning and contribute to data-driven business
+            decisions.
           </p>
         </section>
 
@@ -143,6 +158,7 @@
               <ul class="chips">
                 <li>MySQL</li>
                 <li>PostgreSQL</li>
+                <li>TiDB</li>
               </ul>
             </div>
 
@@ -151,6 +167,8 @@
               <ul class="chips">
                 <li>Power BI</li>
                 <li>Tableau</li>
+                <li>Power Query</li>
+                <li>DAX</li>
               </ul>
             </div>
 
@@ -183,6 +201,17 @@
                 <li>Scrum</li>
               </ul>
             </div>
+
+            <div class="skill">
+              <h3>AI and Generative AI</h3>
+              <ul class="chips">
+                <li>Google Gemini API</li>
+                <li>LangChain</li>
+                <li>FAISS</li>
+                <li>Embeddings</li>
+                <li>Prompt Engineering</li>
+              </ul>
+            </div>
           </div>
         </section>
 
@@ -190,12 +219,73 @@
         <section id="project">
           <h2>Projects</h2>
 
+          <!-- QUESTIONAI PROJECT -->
+          <article class="card project">
+            <h3>QuestionAI – AI-Powered Question Paper Generator</h3>
+
+            <p class="meta">
+              Python · Flask · Google Gemini API · LangChain · FAISS ·
+              HTML · CSS · JavaScript · Bootstrap
+            </p>
+
+            <ul>
+              <li>
+                Developed an AI-powered web application that generates
+                question papers from uploaded study materials.
+              </li>
+
+              <li>
+                Implemented PDF upload and document processing to extract
+                relevant study content.
+              </li>
+
+              <li>
+                Integrated Google Gemini API to generate questions based
+                on the selected subject, marks and difficulty level.
+              </li>
+
+              <li>
+                Used LangChain, embeddings and FAISS vector search to retrieve
+                relevant content from uploaded study materials.
+              </li>
+
+              <li>
+                Created a user-friendly interface for generating and
+                downloading question papers as PDF files.
+              </li>
+
+              <li>
+                Deployed the application on Render and maintained the
+                source code using Git and GitHub.
+              </li>
+            </ul>
+
+            <a
+              class="btn main"
+              href="https://questionai-oregon.onrender.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Live Project
+            </a>
+
+            <a
+              class="btn"
+              href="https://github.com/UddhavThengade/Question-AI"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Source Code on GitHub
+            </a>
+          </article>
+
+          <!-- CAMPUSCARE PROJECT -->
           <article class="card project">
             <h3>CampusCare – Smart Campus Complaint and Management System</h3>
 
             <p class="meta">
-              Python · Flask · MySQL · TiDB Cloud · HTML5 · CSS3 · Bootstrap ·
-              JavaScript
+              Python · Flask · MySQL · TiDB Cloud · HTML5 · CSS3 ·
+              Bootstrap · JavaScript
             </p>
 
             <ul>
@@ -206,8 +296,8 @@
               </li>
 
               <li>
-                Implemented secure student registration, login, profile
-                management, and password management using Flask and Python.
+                Implemented student registration, login, profile management
+                and password management using Flask and Python.
               </li>
 
               <li>
@@ -217,13 +307,12 @@
 
               <li>
                 Developed an admin dashboard to manage complaints, update
-                complaint statuses, publish notices, and manage student
-                notifications.
+                complaint statuses, publish notices and manage notifications.
               </li>
 
               <li>
                 Integrated a cloud-hosted MySQL-compatible TiDB database to
-                store user accounts, complaints, notices, and notifications.
+                store user accounts, complaints, notices and notifications.
               </li>
 
               <li>
@@ -239,18 +328,18 @@
 
             <a
               class="btn main"
-              href="https://campuscare-4lh5.onrender.com"
+              href="https://campuscare-4lh5.onrender.com/"
               target="_blank"
-              rel="noopener"
+              rel="noopener noreferrer"
             >
               View Live Project
             </a>
 
             <a
-              class="btn main"
+              class="btn"
               href="https://github.com/UddhavThengade/CampusCare"
               target="_blank"
-              rel="noopener"
+              rel="noopener noreferrer"
             >
               View Source Code on GitHub
             </a>
@@ -266,13 +355,13 @@
 
             <ul>
               <li>
-                Built an interactive sales dashboard in Power BI and Excel to
-                analyze food delivery data.
+                Built an interactive sales dashboard in Power BI and Excel
+                to analyze food delivery data.
               </li>
 
               <li>
-                Cleaned and transformed the data to improve its quality and the
-                insights drawn from it.
+                Cleaned and transformed the dataset to improve data quality
+                and prepare it for analysis.
               </li>
 
               <li>
@@ -281,12 +370,12 @@
               </li>
 
               <li>
-                Used Excel for data preparation and Power BI for the dashboard
-                and business insights.
+                Used Excel for data preparation and Power BI for dashboard
+                development and business insights.
               </li>
 
               <li>
-                Identified key business trends to support data-driven decisions.
+                Analyzed business trends to support data-driven decisions.
               </li>
             </ul>
 
@@ -294,9 +383,9 @@
               class="btn main"
               href="https://github.com/UddhavThengade/Swiggy-PowerBI-Dashboard/tree/main/power%20BI"
               target="_blank"
-              rel="noopener"
+              rel="noopener noreferrer"
             >
-              View project on GitHub
+              View Project on GitHub
             </a>
           </article>
         </section>
@@ -308,13 +397,93 @@
           <ul class="edu">
             <li>
               <h3>Bachelor of Computer Science (B.C.S.)</h3>
-              <div>Shiv Chhatrapati College, Chhatrapati Sambhaji Nagar</div>
-              <div class="yr">2023 to 2026 · CGPA 7.99</div>
+              <div>
+                Shiv Chhatrapati College, Chhatrapati Sambhajinagar
+              </div>
+              <div class="yr">2023 – 2026 · CGPA 7.99</div>
             </li>
 
             <li>
               <h3>Higher Secondary Certificate (HSC)</h3>
               <div>
-                Rajiv Gandhi Jr. College, Ghodegaon, Chhatrapati Sambhaji Nagar
+                Rajiv Gandhi Jr. College, Ghodegaon, Chhatrapati Sambhajinagar
               </div>
-              <div
+              <div class="yr">2022 – 2023 · 68%</div>
+            </li>
+
+            <li>
+              <h3>Secondary School Certificate (SSC)</h3>
+              <div>
+                SJMV, Ghodegaon, Chhatrapati Sambhajinagar
+              </div>
+              <div class="yr">2020 – 2021 · 80%</div>
+            </li>
+          </ul>
+
+          <h3>Certifications and training</h3>
+
+          <ul class="edu">
+            <li>
+              <h3>Python Data Science with AI</h3>
+              <div>First Bit Solutions, Pune</div>
+              <div class="yr">Professional training</div>
+            </li>
+
+            <li>
+              <h3>Advanced Software Engineering Job Simulation</h3>
+              <div>Walmart Global Tech</div>
+              <div class="yr">Virtual experience</div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact">
+          <h2>Contact me</h2>
+
+          <p class="about">
+            I’m actively looking for opportunities in Data Analytics,
+            Data Analyst internships and entry-level technology roles.
+            Feel free to connect with me for opportunities, collaboration
+            or professional discussions.
+          </p>
+
+          <div class="btns">
+            <a
+              class="btn main"
+              href="mailto:uddhavthengade@gmail.com"
+            >
+              Email me
+            </a>
+
+            <a
+              class="btn"
+              href="https://www.linkedin.com/in/uddhav-thengade-77a807325"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn
+            </a>
+
+            <a
+              class="btn"
+              href="https://github.com/UddhavThengade"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub
+            </a>
+          </div>
+        </section>
+      </main>
+
+      <!-- FOOTER -->
+      <footer>
+        <p>
+          © 2026 Uddhav Thengade. All rights reserved.
+        </p>
+        <p>Designed and developed by Uddhav Thengade.</p>
+      </footer>
+    </div>
+  </body>
+</html>
